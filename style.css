@@ -168,3 +168,33 @@ textarea{resize:vertical}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+.whatsapp-chat {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #071a10;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
+}
+
+.whatsapp-chat:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 560px) {
+  .whatsapp-chat {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .whatsapp-chat span:last-child {
+    display: none;
+  }
+}
