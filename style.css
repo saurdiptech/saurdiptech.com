@@ -4,42 +4,6 @@
   --display:"Space Grotesk",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif;
   --pad:clamp(20px,5vw,72px);
 }
-.nav {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  font-size: 0.95rem;
-  color: var(--muted);
-}
-
-.nav a:hover {
-  color: var(--text);
-}
-
-.nav-cta {
-  flex: none;
-  padding: 9px 18px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: var(--accent-ink) !important;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-@media (max-width: 860px) {
-  .nav.open {
-    display: flex;
-  }
-
-  .nav a {
-    width: 100%;
-  }
-
-  .nav-cta {
-    margin-top: 14px;
-    text-align: center;
-  }
-}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{background:var(--bg);color:var(--text);font:400 17px/1.65 var(--body);overflow-x:hidden}
