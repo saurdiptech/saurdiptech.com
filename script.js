@@ -26,7 +26,5 @@ document.addEventListener('DOMContentLoaded',()=>{
   const form=document.querySelector('#wcf');
   const input=document.querySelector('#wci');
   if(form&&input)form.addEventListener('submit',e=>{e.preventDefault();const text=input.value.trim();if(text){window.open('https://wa.me/918108482828?text='+encodeURIComponent(text),'_blank','noopener');input.value='';}});
-
-  const enquiry=document.querySelector('#f');
   if(enquiry)enquiry.addEventListener('submit',e=>{e.preventDefault();const fd=new FormData(enquiry);const subject='Website enquiry from '+(fd.get('name')||'Visitor');const body=`Name: ${fd.get('name')}\nEmail: ${fd.get('email')}\nPhone: ${fd.get('phone')}\n\n${fd.get('msg')}`;window.location.href='mailto:enquiry@saurdiptech.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});
 });
