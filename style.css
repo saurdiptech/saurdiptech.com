@@ -105,7 +105,7 @@ h2{font-size:clamp(1.9rem,4vw,3rem);max-width:20ch;margin-bottom:12px}
 form{display:grid;gap:14px;text-align:left}
 input,textarea{width:100%;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--glass);color:var(--ink);font:inherit}
 form .btn{justify-self:start}#ok{color:var(--a);min-height:1.5em}
-footer{padding:30px 5vw;color:var(--mute);font-size:.9rem;border-top:1px solid var(--line);text-align:right;background:rgba(2,24,34,.55)}
+footer{padding:30px 5vw;color:var(--mute);font-size:.9rem;border-top:1px solid var(--line);text-align:left;background:rgba(2,24,34,.55)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
 @keyframes spin{to{rotate:360deg}}
 @keyframes sheen{to{background-position:100% 0}}
