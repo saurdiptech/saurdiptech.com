@@ -602,7 +602,6 @@ $$('.maplayers button').forEach(function(x){x.setAttribute('aria-pressed',x===b)
 mf.src=mf.src.replace(/([&?])t=[a-z]/,'$1t='+b.getAttribute('data-t'));
 });
 });
-
 var f=$('#f'),fs=$('#fs');
 if(f)f.addEventListener('submit',async function(e){
 e.preventDefault();
