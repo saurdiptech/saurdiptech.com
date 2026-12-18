@@ -101,11 +101,13 @@ h3{font-size:1.2rem;line-height:1.25;font-weight:700}
 .clist dd{margin:0;font-size:1.05rem;line-height:1.6;color:#fff}
 .clist a{color:#9fd0ff;text-underline-offset:3px}.clist a:hover{color:#fff}
 .phone-support{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
-.phone-support a.contact-icon{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid rgba(159,208,255,.55);border-radius:50%;color:#fff;text-decoration:none}
-.phone-support a.contact-icon[href^="tel:"]{order:-1}
-.phone-support a.contact-icon:hover{background:rgba(255,255,255,.12);color:#fff}
+.phone-support a.contact-icon{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid rgba(255,154,77,.75);border-radius:50%;background:rgba(255,154,77,.08);color:#ff9a4d;text-decoration:none}
+.phone-support>a.contact-icon[href^="tel:"]{order:0}
+.phone-support>a[href^="tel:"]:not(.contact-icon){order:1}
+.phone-support>a.contact-icon[href^="https://wa.me/"]{order:2}
+.phone-support a.contact-icon:hover{background:rgba(255,154,77,.2);color:#ffb16f}
 .phone-support svg{width:20px;height:20px;fill:currentColor}
-.phone-support .support-note{width:100%;color:#d5e3f1;font-size:.95rem}
+.phone-support .support-note{order:3;width:100%;color:#d5e3f1;font-size:.95rem}
 .form{padding:clamp(22px,3.5vw,38px);background:#fff;color:var(--ink);border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .form h3{margin-bottom:22px;font-size:1.4rem}
 .field{margin-bottom:18px}
