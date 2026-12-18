@@ -225,8 +225,11 @@ html{scroll-behavior:auto}
 .slides{position:relative;display:grid}
 .slide{grid-area:1/1;position:relative;display:flex;align-items:center;min-height:clamp(520px,74vh,720px);padding-bottom:78px;visibility:hidden;opacity:0;transition:opacity .7s ease,visibility .7s}
 .slide.on{visibility:visible;opacity:1}
-.slide::before{content:"";position:absolute;inset:0;background:url(sea.webp) var(--pos,62% 42%)/var(--zoom,cover) no-repeat;transform:scale(1.06);transition:transform 9s ease-out}
-.slide.on::before{transform:scale(1.16)}
+.slide::before{content:"";position:absolute;inset:0;background:url(sea.webp) var(--pos,62% 42%)/var(--zoom,cover) no-repeat;transform:scale(1.08);transition:transform .7s ease-out;will-change:transform}
+.slide:nth-child(odd).on::before{animation:heroZoomIn 7s ease-in-out both}
+.slide:nth-child(even).on::before{animation:heroZoomOut 7s ease-in-out both}
+@keyframes heroZoomIn{from{transform:scale(1.08)}to{transform:scale(1.2)}}
+@keyframes heroZoomOut{from{transform:scale(1.2)}to{transform:scale(1.08)}}
 .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,28,52,.94) 0%,rgba(8,34,62,.78) 44%,rgba(10,50,90,.25) 100%)}
 .s1{--pos:62% 42%}.s2{--pos:12% 70%}.s3{--pos:88% 28%}.s4{--pos:48% 100%}.s5{--pos:30% 5%}
 .slide-in{position:relative;z-index:1;padding-top:44px}
