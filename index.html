@@ -486,6 +486,10 @@ html{scroll-behavior:auto}
 .slide.on .loc,.slide.on h1,.slide.on h2,.slide.on .lede,.slide.on .actions{animation:none}
 }
 @media (pointer:fine){body,body *{cursor:url("boat-cursor.svg") 42 10,auto!important}}
+.wake-bubbles{position:fixed;inset:0;z-index:40;overflow:hidden;pointer-events:none}
+.wake-bubble{position:absolute;width:6px;height:6px;border:1px solid rgba(220,245,255,.82);border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.95),rgba(115,204,238,.46) 48%,rgba(73,157,201,.12));box-shadow:0 0 7px rgba(139,220,255,.28);animation:wake-rise .8s ease-out forwards}
+@keyframes wake-rise{0%{opacity:.82;transform:translate(-50%,-50%) scale(.55)}65%{opacity:.55}100%{opacity:0;transform:translate(-50%,-20px) scale(1.45)}}
+@media (prefers-reduced-motion:reduce){.wake-bubbles{display:none}}
 
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -594,6 +598,28 @@ html{scroll-behavior:auto}
 var $=function(s,r){return (r||document).querySelector(s)};
 var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var mq=window.matchMedia('(max-width:1200px)');
+
+/* bubbles in the boat cursor's wake */
+if(window.matchMedia('(pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+var wake=document.createElement('div'),lastWake=0,lastX=0,lastY=0;
+wake.className='wake-bubbles';wake.setAttribute('aria-hidden','true');document.body.appendChild(wake);
+document.addEventListener('pointermove',function(e){
+var now=performance.now(),dx=e.clientX-lastX,dy=e.clientY-lastY;
+if(now-lastWake<65||Math.hypot(dx,dy)<5){lastX=e.clientX;lastY=e.clientY;return}
+lastWake=now;lastX=e.clientX;lastY=e.clientY;
+for(var i=0;i<2;i++){
+if(wake.childElementCount>=28)wake.firstElementChild.remove();
+var bubble=document.createElement('span');
+bubble.className='wake-bubble';
+bubble.style.left=(e.clientX-20-Math.random()*12)+'px';
+bubble.style.top=(e.clientY+7+Math.random()*12)+'px';
+bubble.style.width=bubble.style.height=(4+Math.random()*5)+'px';
+bubble.style.animationDuration=(650+Math.random()*350)+'ms';
+wake.appendChild(bubble);
+setTimeout(function(node){node.remove()},1100,bubble);
+}
+},{passive:true});
+}
 
 /* header shadow */
 var top=$('.top');
