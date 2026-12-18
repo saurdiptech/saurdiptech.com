@@ -417,34 +417,6 @@ html{scroll-behavior:auto}
 .art h3.subh{margin:28px 0 12px;font-size:1.25rem;color:var(--navy);clear:both}
 @media (pointer:fine){body,body *{cursor:url("yacht-cursor.svg") 8 8,auto!important}}
 
-/* Compact company profile on the contact page */
-.profile-feature{position:relative;overflow:hidden;padding:38px 0;background:radial-gradient(ellipse at 82% 0%,rgba(35,115,177,.32),transparent 42%),linear-gradient(145deg,#0a2238,#0b2a49 58%,#102f50);color:#f7fbff}
-.profile-feature::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,#000,transparent 85%);pointer-events:none}
-.profile-feature .wrap{position:relative}
-.profile-eyebrow{margin-bottom:8px;color:#ff9a4d;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
-.profile-title{max-width:900px;color:#fff;font-size:clamp(1.7rem,3.8vw,2.7rem);line-height:1.06;letter-spacing:-.03em}
-.profile-lede{max-width:74ch;margin-top:10px;color:#d4e2f0;font-size:1rem;line-height:1.5}
-.profile-panel{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,1fr);margin-top:16px;overflow:hidden;border:1px solid rgba(115,174,221,.34);border-radius:14px;background:linear-gradient(120deg,rgba(28,78,119,.78),rgba(17,54,88,.78));box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 12px 30px rgba(0,0,0,.18);backdrop-filter:blur(12px)}
-.profile-panel::before{content:"";position:absolute;inset:0 0 auto;height:46%;background:linear-gradient(180deg,rgba(255,255,255,.1),transparent);pointer-events:none}
-.profile-routes{position:relative;display:grid;place-items:center;min-height:160px;padding:12px;background:radial-gradient(ellipse at 48% 52%,rgba(53,126,180,.2),transparent 63%)}
-.profile-routes svg{display:block;width:100%;height:auto;max-height:160px}
-.profile-coverage{position:relative;align-self:center;padding:14px 22px 14px 10px}
-.profile-coverage .profile-eyebrow{margin-bottom:8px}
-.coverage-item+.coverage-item{margin-top:8px}
-.coverage-item h3{margin-bottom:2px;color:#fff;font-size:1rem}
-.coverage-item p{color:#c6d7e8;font-size:.88rem;line-height:1.35}
-.profile-capabilities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
-.profile-capabilities a{display:grid;place-items:center;min-height:44px;padding:8px 12px;border:1px solid rgba(174,209,237,.25);border-radius:8px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));box-shadow:inset 0 1px 0 rgba(255,255,255,.12);color:#f4f8fc;font-size:.92rem;font-weight:600;text-align:center;text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
-.profile-capabilities a:hover{transform:translateY(-2px);border-color:rgba(255,154,77,.7);background:rgba(255,255,255,.12)}
-.profile-certification{padding:14px 0;border-top:1px solid rgba(115,174,221,.25);background:linear-gradient(145deg,#0a2238,#0b2a49 58%,#102f50)}
-.profile-certification .wrap{display:flex;justify-content:flex-end}
-.profile-iso{display:flex;align-items:center;gap:10px;color:#fff}
-.profile-iso-mark{display:grid;place-items:center;width:48px;height:48px;flex:none;border:2px solid #ff8a28;border-radius:50%;background:radial-gradient(circle,#fff 0 48%,#dfeaf4 49% 55%,#143a5e 56%);box-shadow:inset 0 0 0 3px rgba(255,255,255,.12),0 4px 12px rgba(0,0,0,.18);color:#123451;font-size:.75rem;font-weight:800;letter-spacing:.04em}
-.profile-iso>span:last-child,.profile-iso strong,.profile-iso>span:last-child>span{display:block}
-.profile-iso strong{font-size:.95rem}
-.profile-iso span{color:#c6d7e8;font-size:.8rem}
-@media (max-width:800px){.profile-panel{grid-template-columns:1fr}.profile-routes{min-height:130px;padding:10px 18px 0}.profile-routes svg{max-height:130px}.profile-coverage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:10px 18px 16px}.profile-coverage .profile-eyebrow{grid-column:1/-1;margin-bottom:0}.coverage-item+.coverage-item{margin-top:0}.profile-capabilities{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.profile-feature{padding:30px 0}.profile-panel{margin-top:12px;border-radius:12px}.profile-routes{min-height:105px;padding:8px 8px 0}.profile-routes svg{max-height:110px}.profile-coverage{grid-template-columns:1fr;gap:8px;padding:8px 16px 14px}.profile-coverage .profile-eyebrow{grid-column:auto}.profile-capabilities{gap:8px}.profile-capabilities a{min-height:40px;padding:7px}.profile-certification .wrap{justify-content:flex-start}.profile-iso{padding-left:2px}.profile-iso-mark{width:42px;height:42px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -515,45 +487,6 @@ html{scroll-behavior:auto}
 
 <main id="main">
 <section class="pban dark"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span aria-current="page">Contact</span></nav><h1>Contact us</h1><p class="intro">Tell us what you need. We reply within one business day.</p></div></section>
-<section class="profile-feature" aria-labelledby="profile-title">
-<div class="wrap">
-<p class="profile-eyebrow">Company profile</p>
-<h2 class="profile-title" id="profile-title">Complete marine solutions, from bridge to engine room.</h2>
-<p class="profile-lede">Vessel inspection, chartering, ship management, brokerage and technical services for navigation, communication, automation and electrical systems.</p>
-<div class="profile-panel">
-<div class="profile-routes">
-<svg viewBox="0 0 640 280" role="img" aria-labelledby="coverage-title coverage-desc">
-<title id="coverage-title">Service coverage routes</title>
-<desc id="coverage-desc">A route diagram connecting our GCC, India and China service regions.</desc>
-<defs>
-<pattern id="route-grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#9bc5e6" stroke-opacity=".13" stroke-width="1"/></pattern>
-<linearGradient id="route-glow" x1="0" x2="1"><stop stop-color="#ff9a4d" stop-opacity=".8"/><stop offset="1" stop-color="#b6d7f0" stop-opacity=".8"/></linearGradient>
-</defs>
-<rect width="640" height="280" rx="14" fill="url(#route-grid)"/>
-<path d="M112 149C192 148 207 89 302 82S436 101 520 57M112 149c91 2 143 84 238 81s122-48 170-40M112 149c75-36 154-31 216 4s120 48 192 37" fill="none" stroke="url(#route-glow)" stroke-width="2.5" stroke-dasharray="7 8" stroke-linecap="round"/>
-<path d="M112 149c31-30 52-45 82-55m-82 55c34 22 51 39 73 67m117-134c30-13 57-18 88-16m150 40c28-7 51-6 73 0" fill="none" stroke="#b6d7f0" stroke-opacity=".34" stroke-width="1.5"/>
-<g fill="#ff9a4d" stroke="#fff" stroke-width="3"><circle cx="112" cy="149" r="9"/><circle cx="302" cy="82" r="6"/><circle cx="350" cy="230" r="6"/><circle cx="520" cy="57" r="6"/><circle cx="520" cy="190" r="6"/></g>
-<g fill="#f3f8fc" stroke="#0a2238" stroke-width="4" paint-order="stroke" font-family="Public Sans, sans-serif" font-size="18" font-weight="800" letter-spacing="2">
-<text x="54" y="188">GCC</text><text x="258" y="125">INDIA</text><text x="462" y="100">CHINA</text>
-</g>
-<circle cx="112" cy="149" r="17" fill="none" stroke="#ff9a4d" stroke-opacity=".35" stroke-width="2"/>
-</svg>
-</div>
-<div class="profile-coverage">
-<p class="profile-eyebrow">Service coverage</p>
-<div class="coverage-item"><h3>All GCC ports</h3><p>UAE · Saudi Arabia · Oman · Qatar · Bahrain · Kuwait</p></div>
-<div class="coverage-item"><h3>India</h3><p>West and east coast ports</p></div>
-<div class="coverage-item"><h3>China</h3><p>Major coastal ports</p></div>
-</div>
-</div>
-<div class="profile-capabilities" aria-label="Our service capabilities">
-<a href="contact.html">Sales</a>
-<a href="s-specialized.html">Service &amp; Repair</a>
-<a href="s-calibration.html">Calibration</a>
-<a href="s-certificates.html">Certification</a>
-</div>
-</div>
-</section>
 <section class="sec dark" id="contact">
 <div class="wrap">
 
@@ -585,14 +518,6 @@ html{scroll-behavior:auto}
 </div>
 </section>
 
-<section class="profile-certification" aria-label="Quality certification">
-<div class="wrap">
-<div class="profile-iso" aria-label="ISO 9001:2015 Certified Quality Management System">
-<span class="profile-iso-mark" aria-hidden="true">ISO</span>
-<span><strong>ISO 9001:2015 Certified</strong><span>Quality Management System</span></span>
-</div>
-</div>
-</section>
 
 </main>
 
