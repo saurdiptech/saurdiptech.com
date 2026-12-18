@@ -107,7 +107,9 @@ h3{font-size:1.2rem;line-height:1.25;font-weight:700}
 .phone-support>a[href^="tel:"]:not(.contact-icon){order:2}
 .phone-support a.contact-icon:hover{background:rgba(255,154,77,.2);color:#ffb16f}
 .phone-support svg{width:20px;height:20px;fill:currentColor}
-.phone-support .support-note{order:3;width:100%;color:#d5e3f1;font-size:.95rem}
+.phone-support .support-note{order:3;display:inline-flex;align-items:center;gap:9px;max-width:100%;margin-right:100%;padding:8px 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:linear-gradient(180deg,#ec790d,#c65a00 58%,#ad4c00);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 16px rgba(0,0,0,.18);color:#fff;font-size:0;font-weight:800;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.phone-support .support-note::before{content:"";width:20px;height:20px;flex:none;border:2px solid currentColor;border-radius:50%;background:linear-gradient(currentColor,currentColor) 50% 24%/2px 6px no-repeat,linear-gradient(currentColor,currentColor) 66% 60%/6px 2px no-repeat}
+.phone-support .support-note::after{content:"24/7 WORLDWIDE SERVICE & SUPPORT";font-size:.78rem;line-height:1.2}
 .form{padding:clamp(22px,3.5vw,38px);background:#fff;color:var(--ink);border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .form h3{margin-bottom:22px;font-size:1.4rem}
 .field{margin-bottom:18px}
